@@ -23,12 +23,136 @@ The project follows modern Analytics Engineering practices including:
 
 ### Business Problem
 
-- Hotel booking systems generate large volumes of reservation data from multiple customer segments, booking channels, and hotel locations.
- Raw operational data often contains quality issues, missing values, invalid records, and inconsistent business attributes that limit its usefulness for analytical reporting.
-
-The objective of this project is to design and implement an Analytics Engineering platform that transforms raw hotel booking data into trusted, analytics-ready datasets. The solution provides a structured data model, data quality framework, automated validation, and documentation to support accurate business reporting and decision-making.
+- Hotel booking systems generate large volumes of reservation data from multiple customer segments, booking channels, and hotel locations. The objective of this project is to design and implement an Analytics Engineering platform that transforms raw hotel booking data into trusted, analytics-ready datasets. The solution provides a structured data model, data quality framework, automated validation, and documentation to support accurate business reporting and decision-making.
 
 The platform enables analysis of booking trends, customer behavior, cancellation patterns, market segments, hotel performance, and Average Daily Rate (ADR) metrics.
+
+# Business Value Delivered
+
+This project was designed to do more than transform hotel booking data. The analytical models were built to help hotel operators increase revenue, reduce costs, improve operational planning, and strengthen confidence in business decisions.
+
+## 1. Recovering Lost Revenue from Cancellations
+
+### Business Challenge
+Last-minute cancellations leave hotel rooms vacant, resulting in lost revenue opportunities.
+
+### Analytics Solution
+The data platform organizes booking status, lead time, customer type, deposit type, and market segment information into trusted analytical models.
+
+### Business Impact
+Revenue and operations teams can:
+- Identify high-cancellation customer segments
+- Analyze cancellation behavior by booking channel
+- Apply stricter deposit policies to high-risk customers
+- Improve overbooking strategies using historical cancellation patterns
+
+This helps convert otherwise empty rooms into revenue-generating bookings.
+
+---
+
+## 2. Dynamic Pricing and ADR Optimization
+
+### Business Challenge
+Hotels risk losing revenue when room prices are set too low during peak demand or too high during slower periods.
+
+### Analytics Solution
+The dimensional models centralize:
+- Average Daily Rate (ADR)
+- Lead time
+- Hotel type
+- Customer segments
+- Seasonal booking trends
+
+### Business Impact
+Pricing teams can:
+- Identify periods of strong demand
+- Optimize room pricing strategies
+- Launch targeted promotions during low-demand periods
+- Improve Revenue Per Available Room (RevPAR)
+
+This enables revenue management decisions based on data rather than assumptions.
+
+---
+
+## 3. Reducing Acquisition Costs and OTA Dependency
+
+### Business Challenge
+Online Travel Agencies (OTAs) charge significant commissions on reservations, reducing profitability.
+
+### Analytics Solution
+The platform tracks:
+- Booking channels
+- Distribution channels
+- Customer types
+- Repeat guest behavior
+- Market segments
+
+### Business Impact
+Marketing teams can:
+- Measure channel profitability
+- Identify loyal customer segments
+- Increase direct bookings
+- Reduce dependence on expensive third-party booking platforms
+
+This lowers customer acquisition costs while improving profit margins.
+
+---
+
+## 4. Improving Staffing and Operational Planning
+
+### Business Challenge
+Inaccurate demand forecasts lead to overstaffing, understaffing, and inefficient inventory planning.
+
+### Analytics Solution
+The analytics models provide visibility into:
+- Booking patterns
+- Check-in trends
+- Guest demand fluctuations
+- Special customer requests
+
+### Business Impact
+Hotel operations teams can:
+- Schedule staff more accurately
+- Forecast occupancy levels
+- Reduce payroll inefficiencies
+- Improve inventory and supply planning
+
+This creates a better guest experience while reducing operational costs.
+
+---
+
+## 5. Reducing Risk Through Data Quality Controls
+
+### Business Challenge
+Poor-quality data can lead to incorrect pricing decisions, inaccurate reporting, and unreliable forecasts.
+
+### Analytics Solution
+The platform implements:
+- Data quality assessment
+- Business rule discovery
+- Quarantine workflows
+- dbt automated testing
+- Lineage documentation
+
+### Data Quality Controls
+- `not_null` tests
+- `unique` tests
+- `accepted_values` tests
+- `relationship` tests
+
+### Business Impact
+Executive reporting is based on validated and trusted data rather than manually cleaned spreadsheets. This reduces reporting risk, improves confidence in KPIs, and enables faster business decision-making.
+
+---
+
+## Strategic Outcome
+
+By combining Snowflake, dbt, dimensional modeling, automated testing, and data quality frameworks, this project transforms raw hotel booking transactions into a trusted analytics platform capable of supporting:
+- Revenue optimization
+- Customer retention
+- Operational efficiency
+- Executive reporting
+- Data-driven decision making
 
 ---
 ## Technology Stack
